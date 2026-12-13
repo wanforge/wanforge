@@ -31,11 +31,11 @@ Full-Stack · DevOps & Infra · Linux & Systems · Open Source
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=wanforge&show_icons=true&hide_border=true&theme=tokyonight" height="150" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wanforge&layout=compact&hide=HTML,Fluent,SCSS,CSS&hide_border=true&theme=tokyonight&langs_count=6" height="150" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=wanforge&show_icons=true&hide_border=true&theme=tokyonight&version=1.0.0" height="150" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wanforge&layout=compact&hide=HTML,Fluent,SCSS,CSS&hide_border=true&theme=tokyonight&langs_count=6&version=1.0.0" height="150" alt="Top Languages" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=wanforge&hide_border=true&theme=tokyonight" height="150" alt="Streak Stats" />
+<img src="https://streak-stats.demolab.com/?user=wanforge&hide_border=true&theme=tokyonight&version=1.0.0" height="150" alt="Streak Stats" />
 
 </div>
